@@ -1,16 +1,43 @@
-## Hi there 👋
+<h1 align="center">Hallo, ich bin Shehryar Marth 👋</h1>
+<p align="center"><strong>Softwareentwicklung · Netzwerke · IT-Sicherheit</strong></p>
+<p align="center">Deutschland | Deutsch · English · Urdu</p>
 
-<!--
-**Shehryar-Marth/Shehryar-Marth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### Über mich
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Ich interessiere mich dafür, wie Software und IT-Systeme funktionieren. Durch praktische Lernprojekte beschäftige ich mich mit Programmierung, Datenstrukturen, Netzwerkkommunikation und der Entwicklung technischer Lösungen.
+
+### Technologien
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+### Ausgewählte Projekte
+
+| Projekt | Beschreibung | Technologie | Automatisierte Tests |
+| :--- | :--- | :--- | :--- |
+| [MiniRedisJava](https://github.com/Shehryar-Marth/MiniRedisJava) | TCP-basierter Key-Value-Server mit parallelen Client-Verbindungen | Java | [![Tests](https://github.com/Shehryar-Marth/MiniRedisJava/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Shehryar-Marth/MiniRedisJava/actions) |
+| [ForgeC](https://github.com/Shehryar-Marth/Compiler-in-C) | Kleiner Compiler mit Syntaxbaum und C-Codegenerierung | C | [![Tests](https://github.com/Shehryar-Marth/Compiler-in-C/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Shehryar-Marth/Compiler-in-C/actions) |
+| [MiniDatabase](https://github.com/Shehryar-Marth/Database_Marth) | Dateibasierter Schlüssel-Wert-Speicher mit Datenpersistenz | Java | [![Tests](https://github.com/Shehryar-Marth/Database_Marth/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Shehryar-Marth/Database_Marth/actions) |
+| [DocSearch](https://github.com/Shehryar-Marth/SearchEngine_Marth) | Lokale Dokumentensuche mit invertiertem Index und BM25-Ranking | Python | [![Tests](https://github.com/Shehryar-Marth/SearchEngine_Marth/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Shehryar-Marth/SearchEngine_Marth/actions) |
+
+### Aktuelles Projekt
+
+**[Restaurant-Management-System](https://github.com/Shehryar-Marth/Restaurant-Project)** — ein laufendes Lernprojekt zur digitalen Verwaltung von Tischen und Bestellungen.
+
+### Was ich vertiefen möchte
+
+- Softwareentwicklung und Datenbanken
+- TCP/IP und Systemadministration
+- IT-Sicherheit
+- Softwaretests und automatisierte Entwicklungsabläufe
+
+---
+
+Die Repositories dokumentieren meine Lernprojekte, einschließlich KI-gestützter Verbesserungen an Code, Dokumentation und Tests. Sie sind nicht als produktionsreife Anwendungen gedacht.
