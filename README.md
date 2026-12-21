@@ -26,6 +26,7 @@ Ich interessiere mich dafür, wie Software und IT-Systeme funktionieren. Durch p
 | [ForgeC](https://github.com/Shehryar-Marth/Compiler-in-C) | Kleiner Compiler mit Syntaxbaum und C-Codegenerierung | C | [![Tests](https://github.com/Shehryar-Marth/Compiler-in-C/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Shehryar-Marth/Compiler-in-C/actions) |
 | [MiniDatabase](https://github.com/Shehryar-Marth/Database_Marth) | Dateibasierter Schlüssel-Wert-Speicher mit Datenpersistenz | Java | [![Tests](https://github.com/Shehryar-Marth/Database_Marth/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Shehryar-Marth/Database_Marth/actions) |
 | [DocSearch](https://github.com/Shehryar-Marth/SearchEngine_Marth) | Lokale Dokumentensuche mit invertiertem Index und BM25-Ranking | Python | [![Tests](https://github.com/Shehryar-Marth/SearchEngine_Marth/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Shehryar-Marth/SearchEngine_Marth/actions) |
+| [Network Beacon Detection Lab](https://github.com/Shehryar-Marth/RAT-Lifecycle-Simulation-Beacon-Detection-Lab) | Defensive Analyse synthetischer Netzwerkereignisse, Fehlalarme und experimentelle Sigma-Regel | Python | [![Tests](https://github.com/Shehryar-Marth/RAT-Lifecycle-Simulation-Beacon-Detection-Lab/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Shehryar-Marth/RAT-Lifecycle-Simulation-Beacon-Detection-Lab/actions) |
 
 ### Aktuelles Projekt
 
